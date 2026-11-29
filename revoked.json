@@ -1,4 +1,6 @@
 {
-  "revoked": [],
-  "manifest": "eyJwdWJsaXNoZWQiOiIyMDI2LTExLTI5IiwicmV2b2tlZCI6W10sInNlcSI6MTc5NTkzMzU4NX0.0x3nVCnqhQOlrxVIgQynUBndA04rCuh_0hoRLiGLNkQWzOO3FwhVQOlKbj7O8XOV6JdSer086WRYl95CJspaCw"
+  "revoked": [
+    "FB6DF0E8"
+  ],
+  "manifest": "eyJwdWJsaXNoZWQiOiIyMDI2LTExLTI5IiwicmV2b2tlZCI6WyJGQjZERjBFOCJdLCJzZXEiOjE3OTU5MzUyMzR9.h4ZJffkyJaFkUDIUU3tTx0N2jXbhd3IRSerGrJASOCy8J7mFSp8zZRUXSTyVopgnqsEPKeJaP_1cZFXqVtOvDw"
 }
